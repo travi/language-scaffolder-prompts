@@ -48,7 +48,7 @@
     "c8": "11.0.0",
     "commitlint-config-travi": "1.4.74",
     "cross-env": "10.1.0",
-    "cz-conventional-changelog": "4.0.0",
+    "cz-conventional-changelog": "4.0.1",
     "husky": "9.1.7",
     "inquirer": "14.3.1",
     "jest-when": "4.0.3",
